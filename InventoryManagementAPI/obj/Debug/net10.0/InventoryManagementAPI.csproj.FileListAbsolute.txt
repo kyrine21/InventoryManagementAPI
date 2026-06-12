@@ -70,3 +70,4 @@ C:\Users\Kyrine\source\repos\InventoryManagementAPI\InventoryManagementAPI\bin\D
 C:\Users\Kyrine\source\repos\InventoryManagementAPI\InventoryManagementAPI\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
 C:\Users\Kyrine\source\repos\InventoryManagementAPI\InventoryManagementAPI\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
 C:\Users\Kyrine\source\repos\InventoryManagementAPI\InventoryManagementAPI\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Kyrine\source\repos\InventoryManagementAPI\InventoryManagementAPI\obj\Debug\net10.0\InventoryManagementAPI.sourcelink.json

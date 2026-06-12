@@ -38,19 +38,35 @@
   {
     "ContainingType": "InventoryManagementAPI.Controllers.ItemsController",
     "Method": "UpdateItem",
-    "RelativePath": "api/items/{itemName}",
+    "RelativePath": "api/items/{itemID}",
     "HttpMethod": "PATCH",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "itemName",
-        "Type": "System.String",
+        "Name": "itemID",
+        "Type": "System.Int32",
         "IsRequired": true
       },
       {
         "Name": "items",
         "Type": "InventoryManagementAPI.Models.ItemViewModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InventoryManagementAPI.Controllers.ItemsController",
+    "Method": "DeleteAccount",
+    "RelativePath": "api/items/{itemID}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "itemID",
+        "Type": "System.Int32",
         "IsRequired": true
       }
     ],

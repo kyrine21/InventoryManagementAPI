@@ -81,18 +81,23 @@
         }
       }
     },
-    "/api/items/{itemName}": {
+    "/api/items/{itemID}": {
       "patch": {
         "tags": [
           "Items"
         ],
         "parameters": [
           {
-            "name": "itemName",
+            "name": "itemID",
             "in": "path",
             "required": true,
             "schema": {
-              "type": "string"
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
             }
           }
         ],
@@ -116,6 +121,31 @@
           },
           "required": true
         },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Items"
+        ],
+        "parameters": [
+          {
+            "name": "itemID",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
+            }
+          }
+        ],
         "responses": {
           "200": {
             "description": "OK"
@@ -168,6 +198,14 @@
       "Items": {
         "type": "object",
         "properties": {
+          "itemID": {
+            "pattern": "^-?(?:0|[1-9]\\d*)$",
+            "type": [
+              "integer",
+              "string"
+            ],
+            "format": "int32"
+          },
           "itemName": {
             "type": "string"
           },
@@ -184,6 +222,14 @@
       "ItemViewModel": {
         "type": "object",
         "properties": {
+          "itemID": {
+            "pattern": "^-?(?:0|[1-9]\\d*)$",
+            "type": [
+              "integer",
+              "string"
+            ],
+            "format": "int32"
+          },
           "itemName": {
             "type": "string"
           },

@@ -3,15 +3,15 @@
   "WorkspaceRootPath": "C:\\Users\\Kyrine\\source\\repos\\InventoryManagementAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F3F822D3-B28F-4129-B6DD-1E6CD85D74B6}|InventoryManagementAPI\\InventoryManagementAPI.csproj|c:\\users\\kyrine\\source\\repos\\inventorymanagementapi\\inventorymanagementapi\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3F822D3-B28F-4129-B6DD-1E6CD85D74B6}|InventoryManagementAPI\\InventoryManagementAPI.csproj|solutionrelative:inventorymanagementapi\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|c:\\users\\kyrine\\source\\repos\\inventorymanagementapi\\inventorymanagementapi\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|solutionrelative:inventorymanagementapi\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Kyrine\\source\\repos\\ItemInventoryManagementV2\\DataServiceV2\\ItemDataServiceDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3F822D3-B28F-4129-B6DD-1E6CD85D74B6}|InventoryManagementAPI\\InventoryManagementAPI.csproj|c:\\users\\kyrine\\source\\repos\\inventorymanagementapi\\inventorymanagementapi\\models\\itemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3F822D3-B28F-4129-B6DD-1E6CD85D74B6}|InventoryManagementAPI\\InventoryManagementAPI.csproj|solutionrelative:inventorymanagementapi\\models\\itemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|c:\\users\\kyrine\\source\\repos\\inventorymanagementapi\\inventorymanagementapi\\models\\itemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{522E4018-76E1-A533-FB33-1862BA769EA9}|InventoryManagementAPI\\InventoryManagementAPI.csproj|solutionrelative:inventorymanagementapi\\models\\itemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,7 +31,7 @@
               "RelativeDocumentMoniker": "..\\ItemInventoryManagementV2\\DataServiceV2\\ItemDataServiceDB.cs",
               "ToolTip": "C:\\Users\\Kyrine\\source\\repos\\ItemInventoryManagementV2\\DataServiceV2\\ItemDataServiceDB.cs",
               "RelativeToolTip": "..\\ItemInventoryManagementV2\\DataServiceV2\\ItemDataServiceDB.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAqwFAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-12T11:18:02.903Z",
               "EditorCaption": ""
@@ -44,7 +44,7 @@
               "RelativeDocumentMoniker": "InventoryManagementAPI\\Models\\ItemViewModel.cs",
               "ToolTip": "C:\\Users\\Kyrine\\source\\repos\\InventoryManagementAPI\\InventoryManagementAPI\\Models\\ItemViewModel.cs",
               "RelativeToolTip": "InventoryManagementAPI\\Models\\ItemViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-12T10:57:09.7Z",
               "EditorCaption": ""
@@ -57,7 +57,7 @@
               "RelativeDocumentMoniker": "InventoryManagementAPI\\Controllers\\ItemsController.cs",
               "ToolTip": "C:\\Users\\Kyrine\\source\\repos\\InventoryManagementAPI\\InventoryManagementAPI\\Controllers\\ItemsController.cs",
               "RelativeToolTip": "InventoryManagementAPI\\Controllers\\ItemsController.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAowDMAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAqwFcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-12T10:02:14.722Z",
               "EditorCaption": ""

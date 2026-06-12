@@ -50,29 +50,37 @@ namespace InventoryManagementAPI.Controllers
                 newItem);
         }
 
-        HttpPatch("{itemID}")]
-        public IActionResult UpdateItem(int itemID, [FromBody] ItemViewModel items)
-        {
-            if (items == null)
-            {
-                return BadRequest("Order data is required.");
+            [HttpPatch("{itemID}")]
+            public IActionResult UpdateItem(int itemID,[FromBody] Models.ItemViewModel items){
+                if (items == null)
+                {
+                    return BadRequest("Item data is required.");
+                }
+
+                bool updated = _appservice.updateItem(itemID, items.itemCount);
+
+                if (!updated)
+                {
+                    return NotFound();
+                }
+
+                return Ok();
             }
 
-            var existingOrder = _appservice.getAllItems(itemID);
-
-            if (existingOrder == null)
+            [HttpDelete("{itemID}")]
+            public IActionResult DeleteAccount(int itemID)
             {
-                return NotFound();
+                var existingAccount = _appservice.getAllItems();
+
+                if (existingAccount == null)
+                {
+                    return NotFound();
+                }
+
+                _appservice.deleteItem(itemID);
+
+                return Ok();
             }
-
-            _appservice.UpdateItem(
-                id,
-                order.ProductName,
-                order.Quantity
-            );
-
-            return NoContent();
-        }
 
 
     }
